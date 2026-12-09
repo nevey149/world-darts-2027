@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10293b">
+  <meta name="description" content="Follow the 2027 World Darts Championship charity sweepstake leaderboard in support of Blythe House Hospice.">
+  <title>World Darts Championship | Charity Sweepstake</title>
+  <style>
+:root{--navy:#10293b;--navy2:#183a4f;--burg:#96313a;--cream:#f7f5f0;--paper:#fff;--muted:#6b7279;--line:#e5e2db;--soft:#eeebe5;--green:#2f7356;--shadow:0 14px 40px rgba(16,41,59,.06)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--navy);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.5}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}.shell{width:min(1100px,calc(100% - 42px));margin:0 auto}.hero{background:var(--navy);color:#fff;padding:39px 0 26px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.065);border-radius:50%;right:-170px;top:-210px;pointer-events:none;box-shadow:0 0 0 70px rgba(255,255,255,.022),0 0 0 140px rgba(255,255,255,.015)}.eyebrow,.section-kicker{color:#b96a71;font-size:11px;font-weight:800;letter-spacing:.19em}.bullet{padding:0 12px;color:#8196a2}.hero-row{display:flex;align-items:center;justify-content:space-between;gap:20px}.hero h1{font-size:clamp(42px,7vw,77px);letter-spacing:-.064em;line-height:1.03;margin:26px 0 10px;font-weight:830}.hero h1 em{font-style:normal;color:#e5c7c9}.hero-sub{font-size:17px;color:#cad3d9;margin:12px 0 26px}.dart-mark{width:165px;height:165px;border:3px solid #b4666e;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;flex-shrink:0;transform:rotate(8deg);z-index:1}.dart-mark:before{content:"";position:absolute;inset:13px;border:1px dashed #b4666e;border-radius:50%}.dart-mark span{font-size:53px;font-weight:900;letter-spacing:-.07em}.dart-mark small{font-size:10px;letter-spacing:.22em}.hero-bottom{border-top:1px solid rgba(255,255,255,.18);padding-top:17px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;color:#cbd4da;font-size:13px}.hero-bottom strong{color:#fff}.live-indicator{display:inline-flex;align-items:center;gap:9px}.live-indicator i{display:block;width:8px;height:8px;background:#b5d6bc;border-radius:50%;box-shadow:0 0 0 4px rgba(181,214,188,.1)}.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:15px;overflow:hidden;margin:27px 0 30px;box-shadow:var(--shadow)}.summary-item{background:var(--paper);padding:21px 23px}.summary-item small{display:block;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:6px}.summary-item strong{display:block;font-size:28px;letter-spacing:-.05em;line-height:1.2}.summary-item strong span{font-size:15px;color:var(--muted);font-weight:600}.tabs{display:flex;gap:5px;border-bottom:1px solid #d7d3ca;margin-bottom:24px;overflow-x:auto}.tab{padding:15px 22px;background:none;border:0;border-bottom:3px solid transparent;color:#69747d;font-weight:750;white-space:nowrap}.tab.active{border-bottom-color:var(--burg);color:var(--navy)}.tab:hover{color:var(--burg)}.panel{display:none;animation:enter .18s ease-out}.panel.visible{display:block}@keyframes enter{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:20px}.section-head h2{font-size:32px;letter-spacing:-.045em;line-height:1.1;margin:7px 0 6px}.section-head p{color:var(--muted);margin:0;font-size:14px}.filter{min-width:260px}.filter label{display:block;font-size:12px;font-weight:750;color:#53606a;margin-bottom:7px}input,select{width:100%;border:1px solid #cfd4d6;border-radius:9px;background:white;color:var(--navy);padding:12px 13px;outline-offset:2px}input:focus,select:focus{outline:2px solid #bb8086;border-color:#bb8086}.table-wrap{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow)}table{width:100%;border-collapse:collapse}.league-table th{background:var(--navy);color:#fff;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:16px 20px}.league-table th.num,.league-table td.num{text-align:right}.league-table td{padding:13px 20px;border-top:1px solid var(--line);font-size:14px}.league-table tbody tr.team-row{cursor:pointer}.league-table tbody tr.team-row:hover{background:#f8f4f1}.league-table tbody tr:nth-child(even){background:#fcfbf9}.league-table tbody tr:nth-child(even):hover{background:#f8f4f1}.place{width:75px}.position{font-weight:800;font-size:16px}.team-name{font-weight:800;font-size:15px}.team-sub{font-size:11px;color:var(--muted);margin-top:2px}.points{font-weight:850;font-size:19px;color:var(--burg)}.chevron{width:30px}.row-arrow{color:#9da6a9;font-size:19px}.loading,.empty-state{padding:35px;text-align:center;color:var(--muted)}.table-note{font-size:12px;color:var(--muted);margin:12px 0 34px}.team-head{background:var(--navy);color:white;border-radius:14px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}.team-head small{font-size:11px;letter-spacing:.15em;color:#d0b3b7;font-weight:800}.team-head h3{font-size:32px;line-height:1.2;margin:4px 0 5px;letter-spacing:-.04em}.team-head p{margin:0;color:#cbd5db;font-size:13px}.team-score{font-size:49px;font-weight:850;line-height:1;white-space:nowrap;text-align:right}.team-score small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;margin-top:9px}.player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 20px}.player-card{border:1px solid var(--line);background:#fff;border-radius:12px;padding:19px 20px}.player-card-top{display:flex;justify-content:space-between;gap:10px}.player-pot{font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--burg)}.status{font-size:11px;font-weight:800;color:var(--green)}.status.out{color:#9b6770}.player-card h4{font-size:20px;letter-spacing:-.03em;line-height:1.2;margin:10px 0 8px}.player-card .rank{font-size:12px;color:var(--muted)}.player-numbers{border-top:1px solid var(--line);margin-top:17px;padding-top:13px;display:flex;justify-content:space-between}.player-numbers span{font-size:12px;color:var(--muted)}.player-numbers strong{display:block;color:var(--navy);font-size:22px}.share-btn,.primary-btn,.secondary-btn{border:0;border-radius:9px;padding:11px 18px;font-weight:750}.share-btn,.primary-btn{background:var(--burg);color:#fff}.share-btn:hover,.primary-btn:hover{background:#7e2530}.secondary-btn{background:#e8e4de;color:var(--navy)}.fixtures-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:36px}.fixture{background:#fff;border:1px solid var(--line);border-radius:11px;padding:17px 19px}.fixture-top{display:flex;justify-content:space-between;color:#79838a;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}.fixture-player{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;margin:2px -10px;border-radius:6px}.fixture-player.winner{background:#f1f6f0;color:#235f43;font-weight:800}.fixture-player.loser{color:#9a9fa4;text-decoration:line-through}.fixture-player span:last-child{color:#79838a;font-size:11px}.fixture-wait{font-size:12px;color:#a1a7a9}.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.rule{border:1px solid var(--line);background:#fff;border-radius:12px;padding:26px;text-align:center}.rule small{display:block;color:var(--muted);font-size:13px;font-weight:750}.rule strong{display:block;color:var(--burg);font-size:62px;letter-spacing:-.065em;line-height:1.4}.rule span{font-size:12px;color:var(--muted)}.explainer{max-width:780px;margin:26px 0 55px}.explainer h3{margin:23px 0 6px;font-size:17px}.explainer p{color:#56636b;margin:0;line-height:1.75}.footer{background:#eae6df;border-top:1px solid #ddd7ce;margin-top:65px;color:#66717a;padding:28px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:25px}.footer strong{color:var(--navy)}.footer a{color:var(--burg)}.admin-hero{padding:35px 0}.admin-hero h1{font-size:55px;margin:18px 0 8px}.admin-content{min-height:65vh}.back-link{display:inline-block;margin:24px 0;color:var(--burg);font-weight:700;text-decoration:none}.admin-content .panel{background:white;border:1px solid var(--line);padding:28px;border-radius:13px}.admin-content #login-panel{max-width:500px}.admin-content form{display:flex;flex-direction:column;gap:11px;margin-top:20px}.admin-content form label{font-size:13px;font-weight:700}.admin-content form button{align-self:flex-start;margin-top:4px}.error{color:#a52b39}.admin-filter{margin-bottom:20px}.admin-fixture{display:flex;flex-direction:column;gap:7px}.admin-choice{border:1px solid #d2d8da;border-radius:7px;background:#fff;text-align:left;padding:10px;font-size:13px}.admin-choice:hover{border-color:var(--burg);background:#fcf6f5}.admin-choice.selected{border-color:#4d9776;background:#f0f7f1;color:#215b43;font-weight:800}.admin-choice:disabled{opacity:.5;cursor:not-allowed}.admin-clear{border:0;background:transparent;color:var(--burg);font-size:12px;text-align:left;padding:5px 0}.admin-message{color:#386b50;font-weight:700;font-size:13px}
+@media(max-width:760px){.shell{width:min(100% - 26px,1100px)}.hero{padding:29px 0 20px}.hero h1{font-size:clamp(42px,10vw,64px)}.hero-sub{font-size:14px}.dart-mark{width:100px;height:100px}.dart-mark span{font-size:31px}.dart-mark small{font-size:7px}.dart-mark:before{inset:8px}.summary{grid-template-columns:repeat(2,minmax(0,1fr));margin:17px 0 22px}.summary-item{padding:17px}.summary-item strong{font-size:24px}.tabs{margin-bottom:22px}.tab{padding:13px 15px;font-size:13px}.section-head{flex-direction:column;align-items:stretch;gap:18px}.section-head h2{font-size:28px}.filter{min-width:0}.league-table th{padding:13px 11px;font-size:10px}.league-table td{padding:13px 11px;font-size:12px}.league-table .team-name{font-size:13px}.league-table .points{font-size:16px}.league-table .position{font-size:13px}.hide-mobile{display:none}.place{width:45px}.team-head{padding:22px}.team-head h3{font-size:25px}.team-score{font-size:37px}.player-grid{grid-template-columns:1fr}.fixtures-grid{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr;gap:9px}.rule{padding:16px}.rule strong{font-size:42px}.footer-inner{flex-direction:column}.admin-hero h1{font-size:44px}}
+@media(max-width:410px){.dart-mark{display:none}.summary-item small{font-size:11px}.league-table .chevron{display:none}.league-table th,.league-table td{padding-left:8px;padding-right:8px}}
+
+.notice {border:1px solid #d4bd9c;background:#fffaf1;border-radius:10px;padding:13px 16px;margin:16px 0;color:#694b32;font-size:13px;}
+.notice[hidden] {display:none;}
+.footer a {text-decoration:underline;}
+
+</style>
+  
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="eyebrow">LONDON MARATHON 2027 <span class="bullet">•</span> CHARITY SWEEPSTAKE</div>
+      <div class="hero-row"><div><h1>World Darts<br><em>Championship</em></h1><p class="hero-sub">32 teams. 128 players. One champion.</p></div><div class="dart-mark" aria-hidden="true"><span>180</span><small>LET'S PLAY</small></div></div>
+      <div class="hero-bottom"><span class="beneficiary">In support of <strong>Blythe House Hospice</strong></span><span class="live-indicator"><i></i><span id="updated-label">Awaiting first result</span></span></div>
+    </div>
+  </header>
+  <main class="shell">
+    <div id="site-notice" class="notice" hidden></div>
+    <section class="summary" aria-label="Sweepstake statistics">
+      <div class="summary-item"><small>Matches completed</small><strong id="completed">0 <span>/ 127</span></strong></div>
+      <div class="summary-item"><small>Current leader</small><strong id="leader">Joint 1st</strong></div>
+      <div class="summary-item"><small>Winner's prize</small><strong>£80</strong></div>
+      <div class="summary-item"><small>For the hospice</small><strong>£240</strong></div>
+    </section>
+    <nav class="tabs" aria-label="Site sections">
+      <button class="tab active" data-tab="standings" type="button">League table</button>
+      <button class="tab" data-tab="team" type="button">My team</button>
+      <button class="tab" data-tab="fixtures" type="button">Matches</button>
+      <button class="tab" data-tab="rules" type="button">How it works</button>
+    </nav>
+    <section id="standings" class="panel visible">
+      <div class="section-head"><div><div class="section-kicker">THE RACE TO THE TOP</div><h2>League table</h2><p>Ranked by points, then match wins. Exact ties share a position.</p></div><div class="filter"><label for="team-search">Find an entrant or player</label><input id="team-search" type="search" placeholder="Search all 32 teams" autocomplete="off"></div></div>
+      <div class="table-wrap"><table class="league-table"><thead><tr><th class="place">Pos.</th><th>Entrant</th><th class="num">Pts</th><th class="num">Wins</th><th class="num hide-mobile">Still in</th><th class="chevron"></th></tr></thead><tbody id="leaderboard"><tr><td colspan="6" class="loading">Loading teams…</td></tr></tbody></table></div>
+      <p class="table-note">Select a team to see all four players and their individual points.</p>
+    </section>
+    <section id="team" class="panel">
+      <div class="section-head"><div><div class="section-kicker">YOUR FOUR PLAYERS</div><h2>My team</h2><p>Find your team and see who's earning your points.</p></div><div class="filter"><label for="team-select">Choose an entrant</label><select id="team-select"><option value="">Select your team</option></select></div></div>
+      <div id="team-detail" class="empty-state">Select your name above to view your team.</div>
+    </section>
+    <section id="fixtures" class="panel">
+      <div class="section-head"><div><div class="section-kicker">ROAD TO THE FINAL</div><h2>Matches & results</h2><p>Winners advance automatically as results are entered.</p></div><div class="filter"><label for="round-select">Tournament round</label><select id="round-select"><option>Round 1</option><option>Round 2</option><option>Round 3</option><option>Round 4</option><option>Quarter-finals</option><option>Semi-finals</option><option>Final</option></select></div></div>
+      <div id="fixtures-list" class="fixtures-grid"></div>
+    </section>
+    <section id="rules" class="panel">
+      <div class="section-head"><div><div class="section-kicker">THE SCORING SYSTEM</div><h2>How it works</h2><p>Every match won earns points for the entrant who owns that player.</p></div></div>
+      <div class="rule-grid"><div class="rule"><small>Ranks 1–8</small><strong>1.5</strong><span>points per match win</span></div><div class="rule"><small>Ranks 9–32</small><strong>2</strong><span>points per match win</span></div><div class="rule"><small>Ranks 33–128</small><strong>3</strong><span>points per match win</span></div></div>
+      <div class="explainer"><h3>Who wins the sweepstake?</h3><p>The team with the most points after the World Darts Championship final wins £80. The other £240 from the 32 £10 entries goes to Blythe House Hospice, assuming all entries have been paid.</p><h3>What happens if teams are tied?</h3><p>Total points decide the standings first. If points are equal, the team with more match wins ranks higher. If both are equal, the teams share their league position. A tie for the final prize would need to be resolved by the organizer's agreed rules.</p><h3>Does the pre-tournament ranking matter?</h3><p>No. Your average player ranking was a pre-tournament comparison only. It does not give you extra points or decide league positions.</p><h3>How often is this updated?</h3><p>The organizer enters confirmed winners in a Google Sheet. The website checks for updates every minute. Google may take a few minutes to republish changes. This is not an automatic PDC live scoring feed.</p></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><span><strong>World Darts Championship</strong><br>Charity sweepstake for Blythe House Hospice</span><span>Unofficial sweepstake – not affiliated with the PDC.<br>Results entered privately by the organizer in Google Sheets.</span></div></footer>
+<script>
+'use strict';
+let state = null;
+let selectedTeam = null;
+const $ = id => document.getElementById(id);
+const esc = text => String(text ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const fmt = n => Number(n).toLocaleString('en-GB',{maximumFractionDigits:1,minimumFractionDigits: Number(n)%1 ? 1 : 0});
+const player = rank => state?.players[String(rank)];
+const ord = n => n+(n%100>=11&&n%100<=13?'th':n%10===1?'st':n%10===2?'nd':n%10===3?'rd':'th');
+
+function showTab(name) {
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.tab===name));
+  document.querySelectorAll('main .panel').forEach(p=>p.classList.toggle('visible',p.id===name));
+}
+function standings() {
+  const term=$('team-search').value.toLocaleLowerCase().trim();
+  const matches=state.standings.filter(t=>t.name.toLowerCase().includes(term)||t.ranks.some(r=>player(r).name.toLowerCase().includes(term)));
+  $('leaderboard').innerHTML=matches.map(t=>`<tr class="team-row" data-id="${t.id}" tabindex="0" role="button" aria-label="View ${esc(t.name)}'s team"><td class="place"><span class="position">${ord(t.position)}</span></td><td><div class="team-name">${esc(t.name)}</div><div class="team-sub">4 players · pre-tournament avg. ${t.pre_average.toFixed(2)}</div></td><td class="num"><span class="points">${fmt(t.points)}</span></td><td class="num">${t.wins}</td><td class="num hide-mobile">${t.remaining}/4</td><td class="chevron"><span class="row-arrow">›</span></td></tr>`).join('')||'<tr><td class="loading" colspan="6">No matching teams.</td></tr>';
+  document.querySelectorAll('tr.team-row').forEach(row=>{
+    const open=()=>chooseTeam(Number(row.dataset.id));
+    row.addEventListener('click',open);
+    row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  });
+}
+function chooseTeam(id) {
+  selectedTeam=id;
+  $('team-select').value=String(id);
+  showTab('team');
+  renderTeam();
+  const url=new URL(window.location.href);url.searchParams.set('team',String(id));
+  history.replaceState(null,'',url);
+  document.querySelector('.tabs').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderTeam() {
+  const t=state?.standings.find(x=>x.id===selectedTeam);
+  if(!t){$('team-detail').innerHTML='<div class="empty-state">Select your name above to view your team.</div>';return;}
+  $('team-detail').innerHTML=`<div class="team-head"><div><small>${esc(ord(t.position).toUpperCase())} IN THE LEAGUE</small><h3>${esc(t.name)}</h3><p>${t.wins} match ${t.wins===1?'win':'wins'} · ${t.remaining} of 4 players still in</p></div><div class="team-score">${fmt(t.points)}<small>POINTS</small></div></div><div class="player-grid">${t.ranks.map((r,i)=>{
+    const p=player(r);
+    return `<article class="player-card"><div class="player-card-top"><span class="player-pot">POT ${'ABCD'[i]}</span><span class="status ${p.eliminated?'out':''}">${p.eliminated?'Eliminated':'Still in'}</span></div><h4>${esc(p.name)}</h4><div class="rank">Rank ${p.rank} · ${fmt(p.points_per_win)} points per win</div><div class="player-numbers"><div><span>Match wins</span><strong>${p.wins}</strong></div><div><span>Points earned</span><strong>${fmt(p.points)}</strong></div></div></article>`;
+  }).join('')}</div><button class="share-btn" id="share-team" type="button">Copy link to this team</button>`;
+  $('share-team').addEventListener('click',async()=>{
+    const url=new URL(window.location.href);url.searchParams.set('team',String(t.id));
+    try{await navigator.clipboard.writeText(url.toString());$('share-team').textContent='Link copied';}
+    catch(e){window.prompt('Copy this team link:',url.toString());}
+  });
+}
+function renderFixtures() {
+  const round=$('round-select').value;
+  const matches=state.matches.filter(m=>m.round===round);
+  $('fixtures-list').innerHTML=matches.map((m,i)=>`<article class="fixture"><div class="fixture-top"><span>Match ${m.id+1}</span><span>${m.played?'Result confirmed':m.ready?'Awaiting result':'Awaiting players'}</span></div>${m.players.map(r=>{
+    const p=r?player(r):null;
+    return `<div class="fixture-player ${m.winner===r&&r?'winner':m.played&&r?'loser':''}"><span>${p?esc(p.name):'<span class="fixture-wait">To be decided</span>'}</span><span>${p?'#'+p.rank:''}</span></div>`;
+  }).join('')}</article>`).join('');
+}
+function render() {
+  if(!state)return;
+  $('completed').innerHTML=state.completed+' <span>/ '+state.total_matches+'</span>';
+  const leaders=state.standings.filter(t=>t.position===1);
+  $('leader').textContent=leaders.length===1?leaders[0].name:leaders.length+' tied';
+  $('updated-label').textContent=state.last_updated?'Updated '+new Date(state.last_updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}):'Awaiting first result';
+  const chosen=$('team-select').value;
+  $('team-select').innerHTML='<option value="">Select your team</option>'+state.standings.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${t.id}">${esc(t.name)}</option>`).join('');
+  $('team-select').value=selectedTeam?String(selectedTeam):chosen;
+  standings();renderTeam();renderFixtures();
+}
+
+// All scores are computed locally from the public, read-only Google Sheet feed.
+// This is not a PDC live-results service and never accepts edits from visitors.
+const DATA = {"entries":[{"id":1,"name":"Ethan","ranks":[21,53,87,112]},{"id":2,"name":"Dec","ranks":[13,52,89,102]},{"id":3,"name":"Jon","ranks":[8,35,94,127]},{"id":4,"name":"Beth","ranks":[16,63,80,121]},{"id":5,"name":"Umar","ranks":[3,57,86,118]},{"id":6,"name":"Henry B","ranks":[20,47,82,113]},{"id":7,"name":"Ryan","ranks":[9,43,78,117]},{"id":8,"name":"Derren","ranks":[27,49,83,125]},{"id":9,"name":"Brad G","ranks":[22,56,85,128]},{"id":10,"name":"Joe Rose","ranks":[23,64,65,99]},{"id":11,"name":"Ben W","ranks":[10,61,66,97]},{"id":12,"name":"Barry C","ranks":[12,36,90,100]},{"id":13,"name":"Phil Taylor","ranks":[19,33,77,123]},{"id":14,"name":"Fergus Neve","ranks":[29,42,73,122]},{"id":15,"name":"James Neve","ranks":[2,60,68,105]},{"id":16,"name":"Freddie Neve","ranks":[25,48,74,114]},{"id":17,"name":"Iain Taylor","ranks":[1,41,84,104]},{"id":18,"name":"Lee Mason","ranks":[26,46,95,109]},{"id":19,"name":"Britt","ranks":[30,62,92,120]},{"id":20,"name":"Charlotte Blum","ranks":[6,39,71,111]},{"id":21,"name":"Bernard","ranks":[18,51,88,116]},{"id":22,"name":"Liv","ranks":[5,40,91,98]},{"id":23,"name":"Matt Neve","ranks":[15,45,69,108]},{"id":24,"name":"Zee","ranks":[32,50,75,119]},{"id":25,"name":"Nathan","ranks":[11,58,93,110]},{"id":26,"name":"Dan Killeen","ranks":[31,34,72,103]},{"id":27,"name":"James Eggington","ranks":[28,54,76,107]},{"id":28,"name":"Harry","ranks":[7,37,79,115]},{"id":29,"name":"Richard Wood","ranks":[4,44,67,124]},{"id":30,"name":"Alice Storr","ranks":[17,59,70,101]},{"id":31,"name":"Danny P","ranks":[24,55,96,126]},{"id":32,"name":"Jack Pashley","ranks":[14,38,81,106]}],"players":[{"rank":1,"name":"Luke Littler","points_per_win":1.5},{"rank":2,"name":"Gian van Veen","points_per_win":1.5},{"rank":3,"name":"Gerwyn Price","points_per_win":1.5},{"rank":4,"name":"Luke Humphries","points_per_win":1.5},{"rank":5,"name":"Jonny Clayton","points_per_win":1.5},{"rank":6,"name":"Michael van Gerwen","points_per_win":1.5},{"rank":7,"name":"Ross Smith","points_per_win":1.5},{"rank":8,"name":"James Wade","points_per_win":1.5},{"rank":9,"name":"Nathan Aspinall","points_per_win":2},{"rank":10,"name":"Stephen Bunting","points_per_win":2},{"rank":11,"name":"Wessel Nijman","points_per_win":2},{"rank":12,"name":"Martin Schindler","points_per_win":2},{"rank":13,"name":"Josh Rock","points_per_win":2},{"rank":14,"name":"Ryan Searle","points_per_win":2},{"rank":15,"name":"Danny Noppert","points_per_win":2},{"rank":16,"name":"Chris Dobey","points_per_win":2},{"rank":17,"name":"Kevin Doets","points_per_win":2},{"rank":18,"name":"Gary Anderson","points_per_win":2},{"rank":19,"name":"Luke Woodhouse","points_per_win":2},{"rank":20,"name":"Jermaine Wattimena","points_per_win":2},{"rank":21,"name":"Krzysztof Ratajski","points_per_win":2},{"rank":22,"name":"Damon Heta","points_per_win":2},{"rank":23,"name":"Dirk van Duijvenbode","points_per_win":2},{"rank":24,"name":"Rob Cross","points_per_win":2},{"rank":25,"name":"Cameron Menzies","points_per_win":2},{"rank":26,"name":"Niels Zonneveld","points_per_win":2},{"rank":27,"name":"Ryan Joyce","points_per_win":2},{"rank":28,"name":"Andrew Gilding","points_per_win":2},{"rank":29,"name":"William O’Connor","points_per_win":2},{"rank":30,"name":"Niko Springer","points_per_win":2},{"rank":31,"name":"Daryl Gurney","points_per_win":2},{"rank":32,"name":"Joe Cullen","points_per_win":2},{"rank":33,"name":"Dave Chisnall","points_per_win":3},{"rank":34,"name":"Ricardo Pietreczko","points_per_win":3},{"rank":35,"name":"Mike De Decker","points_per_win":3},{"rank":36,"name":"Peter Wright","points_per_win":3},{"rank":37,"name":"Michael Smith","points_per_win":3},{"rank":38,"name":"Karel Sedlacek","points_per_win":3},{"rank":39,"name":"Justin Hood","points_per_win":3},{"rank":40,"name":"Jeffrey de Graaf","points_per_win":3},{"rank":41,"name":"Sebastian Bialecki","points_per_win":3},{"rank":42,"name":"Callan Rydz","points_per_win":3},{"rank":43,"name":"Gabriel Clemens","points_per_win":3},{"rank":44,"name":"Kim Huybrechts","points_per_win":3},{"rank":45,"name":"James Hurrell","points_per_win":3},{"rank":46,"name":"Ricky Evans","points_per_win":3},{"rank":47,"name":"Brendan Dolan","points_per_win":3},{"rank":48,"name":"Mickey Mansell","points_per_win":3},{"rank":49,"name":"Madars Razma","points_per_win":3},{"rank":50,"name":"Raymond van Barneveld","points_per_win":3},{"rank":51,"name":"Scott Williams","points_per_win":3},{"rank":52,"name":"Bradley Brooks","points_per_win":3},{"rank":53,"name":"Mensur Suljovic","points_per_win":3},{"rank":54,"name":"Keane Barry","points_per_win":3},{"rank":55,"name":"Connor Scutt","points_per_win":3},{"rank":56,"name":"Alan Soutar","points_per_win":3},{"rank":57,"name":"Richard Veenstra","points_per_win":3},{"rank":58,"name":"Ritchie Edhouse","points_per_win":3},{"rank":59,"name":"Ian White","points_per_win":3},{"rank":60,"name":"Rob Owen","points_per_win":3},{"rank":61,"name":"Maik Kuivenhoven","points_per_win":3},{"rank":62,"name":"Cristo Reyes","points_per_win":3},{"rank":63,"name":"Max Hopp","points_per_win":3},{"rank":64,"name":"Lukas Wenig","points_per_win":3},{"rank":65,"name":"Cam Crabtree","points_per_win":3},{"rank":66,"name":"Tommy Morris","points_per_win":3},{"rank":67,"name":"Mario Vandenbogaerde","points_per_win":3},{"rank":68,"name":"Beau Greaves","points_per_win":3},{"rank":69,"name":"Tom Sykes","points_per_win":3},{"rank":70,"name":"Tom Bissell","points_per_win":3},{"rank":71,"name":"Charlie Manby","points_per_win":3},{"rank":72,"name":"Darryl Pilgrim","points_per_win":3},{"rank":73,"name":"Cor Dekker","points_per_win":3},{"rank":74,"name":"Christian Kist","points_per_win":3},{"rank":75,"name":"Joe Hunt","points_per_win":3},{"rank":76,"name":"Henry Coates","points_per_win":3},{"rank":77,"name":"Jim Long","points_per_win":3},{"rank":78,"name":"Darius Labanauskas","points_per_win":3},{"rank":79,"name":"Jimmy van Schie","points_per_win":3},{"rank":80,"name":"Alexander Merkx","points_per_win":3},{"rank":81,"name":"Leon Weber","points_per_win":3},{"rank":82,"name":"Owen Bates","points_per_win":3},{"rank":83,"name":"Adam Gawlas","points_per_win":3},{"rank":84,"name":"Jurjen van der Velde","points_per_win":3},{"rank":85,"name":"Greg Ritchie","points_per_win":3},{"rank":86,"name":"Jeffrey de Zwaan","points_per_win":3},{"rank":87,"name":"Derek Coulson","points_per_win":3},{"rank":88,"name":"Rusty-Jake Rodriguez","points_per_win":3},{"rank":89,"name":"Anton Ostlund","points_per_win":3},{"rank":90,"name":"Daniel Klose","points_per_win":3},{"rank":91,"name":"Paolo Nebrida","points_per_win":3},{"rank":92,"name":"Paul Krohne","points_per_win":3},{"rank":93,"name":"Archie Self","points_per_win":3},{"rank":94,"name":"Adam Sevada","points_per_win":3},{"rank":95,"name":"Lisa Ashton","points_per_win":3},{"rank":96,"name":"Raymond Smith","points_per_win":3},{"rank":97,"name":"Andras Borbely","points_per_win":3},{"rank":98,"name":"Jamai van den Herik","points_per_win":3},{"rank":99,"name":"Jesus Salate","points_per_win":3},{"rank":100,"name":"Ben Robb","points_per_win":3},{"rank":101,"name":"Brayden Hall","points_per_win":3},{"rank":102,"name":"Brody Klinge","points_per_win":3},{"rank":103,"name":"Carl Wilson","points_per_win":3},{"rank":104,"name":"Christian Perez","points_per_win":3},{"rank":105,"name":"Daniel Larsson","points_per_win":3},{"rank":106,"name":"David Cameron","points_per_win":3},{"rank":107,"name":"David Fidler","points_per_win":3},{"rank":108,"name":"David Munyua","points_per_win":3},{"rank":109,"name":"Dawid Herberg","points_per_win":3},{"rank":110,"name":"Fallon Sherrock","points_per_win":3},{"rank":111,"name":"Fred Krueger","points_per_win":3},{"rank":112,"name":"Gary Mawson","points_per_win":3},{"rank":113,"name":"Gemma Hayter","points_per_win":3},{"rank":114,"name":"Haruki Muramatsu","points_per_win":3},{"rank":115,"name":"Jack Drayton","points_per_win":3},{"rank":116,"name":"Jose Marques","points_per_win":3},{"rank":117,"name":"Kam Weng Cheng","points_per_win":3},{"rank":118,"name":"Kaya Baysal","points_per_win":3},{"rank":119,"name":"Lihao Wen","points_per_win":3},{"rank":120,"name":"Lok Yin Lee","points_per_win":3},{"rank":121,"name":"Mal Cuming","points_per_win":3},{"rank":122,"name":"Man Lok Leung","points_per_win":3},{"rank":123,"name":"Motomu Sakai","points_per_win":3},{"rank":124,"name":"Nitin Kumar","points_per_win":3},{"rank":125,"name":"Rudie van Staden","points_per_win":3},{"rank":126,"name":"Ryuta Arihara","points_per_win":3},{"rank":127,"name":"Stef Kosters","points_per_win":3},{"rank":128,"name":"Vicky Pruim","points_per_win":3}],"round_one":[[1,74],[61,94],[32,66],[51,86],[16,73],[59,117],[17,109],[55,103],[8,68],[43,121],[25,115],[40,107],[9,79],[42,118],[24,87],[34,90],[4,82],[52,92],[29,119],[58,78],[13,83],[45,71],[20,99],[46,72],[5,75],[62,93],[28,120],[44,114],[12,67],[38,108],[21,77],[41,104],[2,111],[36,76],[31,97],[53,127],[15,101],[39,105],[18,84],[37,102],[7,88],[60,106],[26,112],[49,91],[10,123],[64,128],[23,125],[50,113],[3,96],[56,80],[30,70],[47,126],[14,69],[48,65],[19,100],[57,122],[6,116],[54,110],[27,81],[35,124],[11,98],[63,85],[22,89],[33,95]],"scoring":{"top8":1.5,"rank9to32":2,"rank33to128":3},"prize":80,"charity":"Blythe House Hospice","charity_pot":240};
+// After publishing the Results tab of the Google Sheet as CSV, paste the URL here.
+const RESULTS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRkK14xHWlSMV88-yBXLIn3-jEgfTt-8x7B9tiHLig7RZgupoPJLdOk7Fs1_SkZO-qk2cq5uMjoqwbK/pub?gid=857934914&single=true&output=csv";
+const ROUNDS = ['Round 1','Round 2','Round 3','Round 4','Quarter-finals','Semi-finals','Final'];
+const STAGES = [0,64,96,112,120,124,126,127];
+function stage(i){ return ROUNDS[STAGES.findIndex((n,k)=>k<STAGES.length-1&&i>=n&&i<STAGES[k+1])]; }
+function parseCsv(csv) {
+  const rows=[]; let row=[],cell='',quoted=false;
+  csv=csv.replace(/^\uFEFF/,'');
+  for(let i=0;i<csv.length;i++){const c=csv[i];
+    if(quoted){if(c==='"'&&csv[i+1]==='"'){cell+='"';i++;}else if(c==='"')quoted=false;else cell+=c;}
+    else if(c==='"')quoted=true;else if(c===','){row.push(cell);cell='';}
+    else if(c==='\n'){row.push(cell.replace(/\r$/,''));rows.push(row);row=[];cell='';}
+    else cell+=c;
+  }
+  if(cell!==''||row.length){row.push(cell.replace(/\r$/,''));rows.push(row);}
+  return rows;
+}
+function readWinners(csv) {
+  const rows=parseCsv(csv);
+  if(!rows.length)throw Error('Empty results spreadsheet');
+  const head=rows[0].map(s=>s.trim().toLowerCase());
+  const mid=head.findIndex(s=>s==='match id'||s==='match');
+  const wid=head.findIndex(s=>s==='winner rank'||s.startsWith('winner rank '));
+  if(mid<0||wid<0)throw Error('Results tab must have Match ID and Winner rank columns');
+  const winners={};
+  for(const row of rows.slice(1)){
+    const match=Number(row[mid]);const raw=(row[wid]||'').trim();
+    if(!raw)continue;
+    if(!Number.isInteger(match)||match<1||match>127||!/^\d+$/.test(raw))continue;
+    const rank=Number(raw);if(rank>=1&&rank<=128)winners[match-1]=rank;
+  }
+  return winners;
+}
+function calculate(winners) {
+  const players=Object.fromEntries(DATA.players.map(p=>[p.rank,{...p,wins:0,points:0,eliminated:false}]));
+  const eliminated=new Set(), matches=[], invalid=[];
+  for(let i=0;i<127;i++){
+    let pair;
+    if(i<64)pair=DATA.round_one[i];
+    else {
+      const round=STAGES.findIndex((n,k)=>k<STAGES.length-1&&i>=n&&i<STAGES[k+1]);
+      const index=(i-STAGES[round])*2;
+      pair=[matches[STAGES[round-1]+index].winner,matches[STAGES[round-1]+index+1].winner];
+    }
+    const chosen=winners[i];
+    const ready=pair.every(p=>p!==null);
+    const winner=ready&&pair.includes(chosen)?chosen:null;
+    if(chosen!==undefined&&winner===null)invalid.push(i+1);
+    if(winner!==null){
+      players[winner].wins++;players[winner].points+=players[winner].points_per_win;
+      eliminated.add(pair[0]===winner?pair[1]:pair[0]);
+    }
+    matches.push({id:i,round:stage(i),players:pair,winner,ready,played:winner!==null});
+  }
+  for(const r of eliminated)players[r].eliminated=true;
+  const standings=DATA.entries.map(t=>({id:t.id,name:t.name,ranks:t.ranks,
+    points:t.ranks.reduce((sum,r)=>sum+players[r].points,0),
+    wins:t.ranks.reduce((sum,r)=>sum+players[r].wins,0),
+    remaining:t.ranks.filter(r=>!eliminated.has(r)).length,
+    pre_average:t.ranks.reduce((sum,r)=>sum+r,0)/4}));
+  standings.sort((a,b)=>b.points-a.points||b.wins-a.wins||a.id-b.id);
+  let position=0;standings.forEach((t,i)=>{
+    if(i===0||t.points!==standings[i-1].points||t.wins!==standings[i-1].wins)position=i+1;
+    t.position=position;
+  });
+  return {players,standings,matches,completed:matches.filter(m=>m.played).length,
+    total_matches:127,last_updated:null,invalid_results:invalid};
+}
+function setNotice(text){const n=$('site-notice');n.textContent=text;n.hidden=!text;}
+async function refresh() {
+  if(!RESULTS_CSV_URL){
+    state=calculate({});render();
+    $('updated-label').textContent='Google Sheets results connected';
+    setNotice('PREVIEW ONLY – all 32 teams and fixtures are loaded, but the Google Sheet results feed has not been connected yet. No match results are shown.');
+    return;
+  }
+  try{
+    const u=RESULTS_CSV_URL+(RESULTS_CSV_URL.includes('?')?'&':'?')+'t='+Date.now();
+    const response=await fetch(u,{cache:'no-store'});
+    if(!response.ok)throw Error('Results feed returned '+response.status);
+    const winners=readWinners(await response.text());
+    state=calculate(winners);render();
+    $('updated-label').textContent='Checked '+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+    setNotice(state.invalid_results.length?'Some results do not match the current bracket and have been ignored. Organizer: check matches '+state.invalid_results.join(', ')+'.':'');
+  }catch(e){
+    if(!state){state=calculate({});render();}
+    $('updated-label').textContent='Results feed unavailable';
+    setNotice('Could not load the published results sheet. Standings may be out of date. Please try again shortly.');
+  }
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>showTab(t.dataset.tab)));
+$('team-search').addEventListener('input',()=>state&&standings());
+$('team-select').addEventListener('change',e=>{
+  if(e.target.value)chooseTeam(Number(e.target.value));
+  else{selectedTeam=null;renderTeam();}
+});
+$('round-select').addEventListener('change',()=>state&&renderFixtures());
+const initial=new URLSearchParams(location.search).get('team');
+if(initial&&/^\d+$/.test(initial)){selectedTeam=Number(initial);showTab('team');}
+refresh();setInterval(refresh,60000);
+
+</script>
+</body>
+</html>
